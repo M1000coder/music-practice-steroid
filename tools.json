@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Practice minutes per week",
+  "unit": "min/week",
+  "fields": [
+   {
+    "label": "Minutes per day",
+    "default": 35.0
+   },
+   {
+    "label": "Days per week",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Weeks to target tempo",
+  "unit": "weeks",
+  "fields": [
+   {
+    "label": "Current tempo (bpm)",
+    "default": 80.0
+   },
+   {
+    "label": "Target tempo (bpm)",
+    "default": 112.0
+   },
+   {
+    "label": "Increase per week (bpm)",
+    "default": 4.0
+   }
+  ],
+  "expr": "(b-a)/c"
+ },
+ {
+  "name": "Repetitions to plan",
+  "unit": "repetitions",
+  "fields": [
+   {
+    "label": "Hard sections",
+    "default": 8.0
+   },
+   {
+    "label": "Repetitions per section",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Notes per minute",
+  "unit": "notes/min",
+  "fields": [
+   {
+    "label": "Tempo (bpm)",
+    "default": 96.0
+   },
+   {
+    "label": "Notes per beat",
+    "default": 2.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Practice streak",
+  "unit": "% of goal",
+  "fields": [
+   {
+    "label": "Days practised",
+    "default": 24.0
+   },
+   {
+    "label": "Goal days",
+    "default": 30.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Lesson cost per practice hour",
+  "unit": "\u20ac/hour",
+  "fields": [
+   {
+    "label": "Lesson price (\u20ac)",
+    "default": 45.0
+   },
+   {
+    "label": "Practice hours per week",
+    "default": 5.0
+   }
+  ],
+  "expr": "a/(b*4.33)"
+ },
+ {
+  "name": "Ear training accuracy",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Correct",
+    "default": 42.0
+   },
+   {
+    "label": "Questions",
+    "default": 50.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Memorisation chunks",
+  "unit": "chunks",
+  "fields": [
+   {
+    "label": "Bars in piece",
+    "default": 64.0
+   },
+   {
+    "label": "Bars per chunk",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Takes for one good recording",
+  "unit": "takes (expected)",
+  "fields": [
+   {
+    "label": "Success chance per take (%)",
+    "default": 25.0
+   }
+  ],
+  "expr": "100/a"
+ },
+ {
+  "name": "Warmup share",
+  "unit": "% of session",
+  "fields": [
+   {
+    "label": "Warmup (minutes)",
+    "default": 10.0
+   },
+   {
+    "label": "Session (minutes)",
+    "default": 45.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Practice hours per year",
+  "unit": "h/year",
+  "fields": [
+   {
+    "label": "Hours per week",
+    "default": 5.5
+   },
+   {
+    "label": "Weeks practised",
+    "default": 48.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Accuracy improvement",
+  "unit": "points",
+  "fields": [
+   {
+    "label": "Accuracy now (%)",
+    "default": 82.0
+   },
+   {
+    "label": "Accuracy at start (%)",
+    "default": 64.0
+   }
+  ],
+  "expr": "a-b"
+ }
+]
